@@ -17,3 +17,10 @@ dependencies = [
  "aoc-utils",
  "combinatorics",
 ]
+
+[[package]]
+name = "day-02"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+]
