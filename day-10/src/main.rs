@@ -36,7 +36,12 @@ fn main() -> aoc_utils::Result {
 				acc.1 + if jolt_difference == 3 { 1 } else { 0 },
 			)
 		});
-	println!("number of differences of 1 jolt \x1b[33m{}\x1b[0m * number of differences of three jolts \x1b[33m{}\x1b[0m = {}", one_jolt_differences_count, three_jolt_differences_count, aoc_utils::output::highlight(one_jolt_differences_count * three_jolt_differences_count));
+	println!(
+		"number of differences of 1 jolt {} * number of differences of three jolts {} = {}",
+		aoc_utils::output::highlight_soft(one_jolt_differences_count),
+		aoc_utils::output::highlight_soft(three_jolt_differences_count),
+		aoc_utils::output::highlight(one_jolt_differences_count * three_jolt_differences_count)
+	);
 
 	let number_of_paths = get_number_of_paths(&adapters);
 	println!(

@@ -22,12 +22,14 @@ fn main() -> aoc_utils::Result {
 		.collect::<aoc_utils::Result<Vec<u32>>>()?;
 
 	println!(
-		"product of two entries adding up to \x1b[33m2020\x1b[0m is: {}",
+		"product of two entries adding up to {} is: {}",
+		aoc_utils::output::highlight_soft(2020),
 		aoc_utils::output::highlight(find_combinations_product_whose_sum_is(&entries, 2, 2020))
 	);
 
 	println!(
-		"product of two entries adding up to \x1b[33m2020\x1b[0m is: {}",
+		"product of two entries adding up to {} is: {}",
+		aoc_utils::output::highlight_soft(2020),
 		aoc_utils::output::highlight(find_combinations_product_whose_sum_is(&entries, 3, 2020))
 	);
 
