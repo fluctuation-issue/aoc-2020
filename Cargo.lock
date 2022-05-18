@@ -66,3 +66,16 @@ version = "0.1.0"
 dependencies = [
  "aoc-utils",
 ]
+
+[[package]]
+name = "day-09"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+ "combinatorics",
+ "partial-sums",
+]
+
+[[package]]
+name = "partial-sums"
+version = "0.1.0"
