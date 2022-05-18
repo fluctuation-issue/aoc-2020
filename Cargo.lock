@@ -92,6 +92,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-12"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+ "path-finding",
+]
+
+[[package]]
 name = "partial-sums"
 version = "0.1.0"
 
