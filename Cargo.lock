@@ -149,6 +149,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-20"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+ "combinatorics",
+ "primes",
+]
+
+[[package]]
 name = "partial-sums"
 version = "0.1.0"
 
@@ -161,4 +170,8 @@ dependencies = [
 
 [[package]]
 name = "point"
+version = "0.1.0"
+
+[[package]]
+name = "primes"
 version = "0.1.0"
