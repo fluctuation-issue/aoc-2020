@@ -129,7 +129,7 @@ pub fn apply_orientation_to_pixels(
 	let new_pixels = match orientation.flip {
 		Flip::Vertical => flip_vertical(pixels, dimensions.0, dimensions.1),
 		Flip::Horizontal => flip_horizontal(pixels, dimensions.0, dimensions.1),
-		Flip::Initial => pixels.iter().copied().collect(),
+		Flip::Initial => pixels.to_vec(),
 	};
 	match orientation.rotation {
 		Rotation::Deg0 => (dimensions, new_pixels),

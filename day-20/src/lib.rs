@@ -202,7 +202,7 @@ fn get_border_occurrences(tiles: &[Tile]) -> HashMap<u16, u16> {
 		}
 		acc
 	};
-	tiles.iter().map(|tile| tile.borders()).flatten().fold(
+	tiles.iter().flat_map(|tile| tile.borders()).fold(
 		HashMap::new(),
 		increment_border_occurrences_count_or_insert_one,
 	)
@@ -328,9 +328,9 @@ pub fn determine_water_roughness(tiles: &[Tile], corner_tiles: &[&Tile]) -> usiz
 					SeaTile::Black => '#',
 					SeaTile::Monster => 'O',
 				};
-			print!("{}", tile_character);
+			eprint!("{}", tile_character);
 		}
-		println!();
+		eprintln!();
 	}
 
 	max_roughness_monster_map.roughness()

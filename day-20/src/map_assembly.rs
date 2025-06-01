@@ -234,7 +234,7 @@ fn select_start_tile(tiles: &[Tile], start_corner_position: usize) -> Orientatio
 	}
 }
 
-fn are_all_tiles_assembled(assembled_tiles: &mut Vec<Option<AssembledTile>>) -> bool {
+fn are_all_tiles_assembled(assembled_tiles: &mut [Option<AssembledTile>]) -> bool {
 	!assembled_tiles
 		.iter()
 		.any(|assembled_tile| assembled_tile.is_none())
