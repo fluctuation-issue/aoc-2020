@@ -20,7 +20,6 @@ fn pick_up_cups(cups: &mut Vec<usize>, current_cup_position: usize) -> Vec<usize
 		.map(|offset| (current_cup_position + offset) % cups.len());
 	let mut picked_up_cups = cup_indices_to_pick
 		.enumerate()
-		.into_iter()
 		.collect::<Vec<_>>();
 	picked_up_cups.sort_by_key(|(_, cup_position)| *cup_position);
 	let mut picked_up_cups = picked_up_cups
@@ -92,7 +91,7 @@ fn decrement_cup(min_cup: usize, max_cup: usize, current_cup: usize) -> usize {
 }
 
 fn perform_crab_move_updating_circle(
-	circle: &mut Vec<usize>,
+	circle: &mut [usize],
 	min_cup: usize,
 	max_cup: usize,
 	tail: &mut usize,
