@@ -191,8 +191,7 @@ fn find_ticket_scanning_error_rate(notes: &Notes) -> u32 {
 	notes
 		.nearby_tickets
 		.iter()
-		.map(|nearby_ticket| get_values_invalid_for_any_field(&notes.fields, nearby_ticket))
-		.flatten()
+		.flat_map(|nearby_ticket| get_values_invalid_for_any_field(&notes.fields, nearby_ticket))
 		.sum::<u32>()
 }
 
