@@ -61,7 +61,7 @@ fn is_hair_color_valid(hair_color: &str) -> bool {
 		&& hair_color
 			.chars()
 			.skip(1)
-			.all(|character| ('a'..='z').contains(&character) || character.is_ascii_digit())
+			.all(|character| character.is_ascii_lowercase() || character.is_ascii_digit())
 }
 
 fn is_eye_color_valid(eye_color: &str) -> bool {
