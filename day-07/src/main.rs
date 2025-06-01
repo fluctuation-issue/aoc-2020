@@ -168,5 +168,3 @@ fn main() -> aoc_utils::Result {
 	Ok(())
 }
 
-#[cfg(test)]
-mod tests {}
