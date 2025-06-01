@@ -3,7 +3,7 @@ use std::collections::HashSet;
 fn count_questions_anyone_answered_yes_in_group(group_answers: &str) -> usize {
 	let questions = group_answers
 		.chars()
-		.filter(|character| ('a'..='z').contains(character))
+		.filter(|character| character.is_ascii_lowercase())
 		.collect::<HashSet<char>>();
 	questions.len()
 }
@@ -11,7 +11,7 @@ fn count_questions_anyone_answered_yes_in_group(group_answers: &str) -> usize {
 fn count_questions_everyone_answered_yes_in_group(group_answers: &str) -> usize {
 	let questions = group_answers
 		.chars()
-		.filter(|character| ('a'..='z').contains(character))
+		.filter(|character| character.is_ascii_lowercase())
 		.collect::<HashSet<char>>();
 	let all_individual_answers = group_answers.split('\n').collect::<Vec<&str>>();
 	questions
@@ -50,6 +50,3 @@ fn main() -> aoc_utils::Result {
 
 	Ok(())
 }
-
-#[cfg(test)]
-mod tests {}
