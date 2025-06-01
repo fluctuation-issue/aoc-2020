@@ -55,7 +55,7 @@ fn find_contest_earliest_timestamp(buses: &[Bus]) -> i64 {
 		let ni = bus.id as i64;
 		let not_ni = n / ni;
 		let e = modinv(not_ni, ni).unwrap() * not_ni;
-		x += e * ((3 * bus.id - bus.offset) % bus.id) as i64;
+		x += e * ((3 * bus.id as i64 - bus.offset as i64) % bus.id as i64);
 	}
 	x %= n;
 	x
