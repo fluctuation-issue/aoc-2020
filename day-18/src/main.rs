@@ -150,8 +150,8 @@ impl std::str::FromStr for Expression {
 		if is_constant {
 			Ok(Self::Constant(input.parse::<u64>().unwrap()))
 		} else {
-			let input = input.strip_prefix('(').or(Some(input)).unwrap();
-			let input = input.strip_suffix(')').or(Some(input)).unwrap();
+			let input = input.strip_prefix('(').unwrap_or(input);
+			let input = input.strip_suffix(')').unwrap_or(input);
 			Ok(Self::Operation(Box::new(
 				Operation::from_str(input).unwrap(),
 			)))
