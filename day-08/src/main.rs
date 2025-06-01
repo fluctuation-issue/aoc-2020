@@ -122,7 +122,7 @@ fn execute_program(instructions: &[Instruction]) -> i32 {
 }
 
 fn fix_program(instructions: &[Instruction]) -> i32 {
-	let mut instructions: Vec<Instruction> = instructions.iter().copied().collect();
+	let mut instructions: Vec<Instruction> = instructions.to_vec();
 	for i in 0..instructions.len() {
 		let previous_instruction = instructions[i];
 		match instructions[i] {
