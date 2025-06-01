@@ -57,16 +57,10 @@ fn make_recursive_round(deck_1: &mut PlayerDeck, deck_2: &mut PlayerDeck) {
 		deck_1.cards.len() >= top_card_1 as usize && deck_2.cards.len() >= top_card_2 as usize;
 	if winner_is_determined_by_recursive_combat {
 		let mut new_deck_1 = PlayerDeck {
-			cards: deck_1.cards[..top_card_1 as usize]
-				.iter()
-				.copied()
-				.collect(),
+			cards: deck_1.cards[..top_card_1 as usize].to_vec()
 		};
 		let mut new_deck_2 = PlayerDeck {
-			cards: deck_2.cards[..top_card_2 as usize]
-				.iter()
-				.copied()
-				.collect(),
+			cards: deck_2.cards[..top_card_2 as usize].to_vec()
 		};
 		if does_player_one_win_recursive_combat(&mut new_deck_1, &mut new_deck_2) {
 			deck_1.cards.push(top_card_1);
@@ -91,8 +85,8 @@ fn does_player_one_win_recursive_combat(deck_1: &mut PlayerDeck, deck_2: &mut Pl
 		if deck_1_states.contains(&deck_1.cards) || deck_2_states.contains(&deck_2.cards) {
 			return true;
 		}
-		deck_1_states.push(deck_1.cards.iter().copied().collect::<Vec<u32>>());
-		deck_2_states.push(deck_2.cards.iter().copied().collect::<Vec<u32>>());
+		deck_1_states.push(deck_1.cards.to_vec());
+		deck_2_states.push(deck_2.cards.to_vec());
 		make_recursive_round(deck_1, deck_2);
 	}
 	deck_2.cards.is_empty()
