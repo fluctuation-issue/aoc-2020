@@ -44,14 +44,14 @@ fn load_grid4(initial_grid: &[bool], width: usize, height: usize) -> Grid4 {
 
 fn make_cycles_grid3(initial_grid: &[bool], width: usize, height: usize) {
 	let mut grid = load_grid3(initial_grid, width, height);
-	println!("before any cycle");
-	println!("{}\n", grid);
+	eprintln!("before any cycle");
+	eprintln!("{}\n", grid);
 
 	for _ in 0..6 {
 		grid.cycle();
 	}
-	println!("after 6 cycles");
-	println!("{}", grid);
+	eprintln!("after 6 cycles");
+	eprintln!("{}", grid);
 
 	println!(
 		"number of cubes after {} cycles: {}",
@@ -62,14 +62,14 @@ fn make_cycles_grid3(initial_grid: &[bool], width: usize, height: usize) {
 
 fn make_cycles_grid4(initial_grid: &[bool], width: usize, height: usize) {
 	let mut grid = load_grid4(initial_grid, width, height);
-	println!("before any cycle");
-	println!("{}\n", grid);
+	eprintln!("before any cycle");
+	eprintln!("{}\n", grid);
 
 	for _ in 0..6 {
 		grid.cycle();
 	}
-	println!("after 6 cycles");
-	println!("{}", grid);
+	eprintln!("after 6 cycles");
+	eprintln!("{}", grid);
 
 	println!(
 		"number of cubes after {} cycles: {}",

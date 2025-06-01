@@ -27,11 +27,11 @@ impl Grid {
 		self.chunks
 			.iter()
 			.filter_map(|(key, chunk)| {
-				let key = (key.0 as i32, key.1 as i32, key.2 as i32);
+				let key = (key.0, key.1, key.2);
 				if dimension_getter(&key) == min_chunk_dimension {
 					Some(chunk.iter().map(move |point| {
 						let point = (point.0 as i32, point.1 as i32, point.2 as i32);
-						dimension_getter(&point) as i32 + dimension_getter(&key) * CHUNK_SIZE as i32
+						dimension_getter(&point) + dimension_getter(&key) * CHUNK_SIZE as i32
 					}))
 				} else {
 					None
@@ -58,11 +58,11 @@ impl Grid {
 		self.chunks
 			.iter()
 			.filter_map(|(key, chunk)| {
-				let key = (key.0 as i32, key.1 as i32, key.2 as i32);
+				let key = (key.0, key.1, key.2);
 				if dimension_getter(&key) == max_chunk_dimension {
 					Some(chunk.iter().map(move |point| {
 						let point = (point.0 as i32, point.1 as i32, point.2 as i32);
-						dimension_getter(&point) as i32 + dimension_getter(&key) * CHUNK_SIZE as i32
+						dimension_getter(&point) + dimension_getter(&key) * CHUNK_SIZE as i32
 					}))
 				} else {
 					None
