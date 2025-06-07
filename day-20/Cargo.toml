@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+arithmetic = { workspace = true}
 aoc-utils = { workspace = true }
 combinatorics = { workspace = true}
-primes = { workspace = true}

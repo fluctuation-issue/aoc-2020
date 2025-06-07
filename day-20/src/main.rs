@@ -8,7 +8,7 @@ fn parse_tiles(input: &str) -> Result<Vec<Tile>, ParseTileError> {
 
 fn main() -> aoc_utils::Result {
 	let input = aoc_utils::input::read_lines_to_vec()?.join("\n");
-	let tiles = parse_tiles(&input)?;
+	let tiles = parse_tiles(input.trim())?;
 
 	let corner_tiles = find_corner_tiles(&tiles);
 	println!(

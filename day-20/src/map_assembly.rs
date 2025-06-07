@@ -104,7 +104,7 @@ fn get_tiles_positions(
 }
 
 fn get_possible_map_sizes(tiles_count: usize) -> Vec<(u32, u32)> {
-	let mut tiles_len_primes_composition = primes::get_primes_composition(tiles_count as u32);
+	let mut tiles_len_primes_composition = arithmetic::primes::get_primes_composition(tiles_count as u32);
 	tiles_len_primes_composition.retain(|factor| *factor > 1);
 	let mut possible_map_sizes = HashSet::<(u32, u32)>::new();
 	for i in 0..tiles_len_primes_composition.len() {

@@ -14,6 +14,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "arithmetic"
+version = "0.2.0"
+
+[[package]]
 name = "combinatorics"
 version = "0.1.0"
 
@@ -160,8 +164,8 @@ name = "day-20"
 version = "0.1.0"
 dependencies = [
  "aoc-utils",
+ "arithmetic",
  "combinatorics",
- "primes",
 ]
 
 [[package]]
@@ -212,8 +216,4 @@ dependencies = [
 
 [[package]]
 name = "point"
-version = "0.1.0"
-
-[[package]]
-name = "primes"
 version = "0.1.0"

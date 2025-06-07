@@ -30,7 +30,7 @@ members = [
 
 [workspace.dependencies]
 aoc-utils = { version = "0", path = "../aoc-helpers/lib/aoc-utils" }
+arithmetic = { version = "0", path = "../aoc-helpers/lib/arithmetic" }
 combinatorics = { version = "0", path = "../aoc-helpers/lib/combinatorics" }
 partial-sums = { version = "0", path = "../aoc-helpers/lib/partial-sums" }
 path-finding = { version = "0", path = "../aoc-helpers/lib/path-finding" }
-primes = { version = "0", path = "../aoc-helpers/lib/primes" }
